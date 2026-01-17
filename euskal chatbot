@@ -1,0 +1,6 @@
+euskal-chatbot/
+ ├─ server.js
+ ├─ index.html
+ ├─ package.json
+ ├─ users.json
+ ├─ .env
